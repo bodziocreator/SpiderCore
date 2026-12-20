@@ -1,0 +1,136 @@
+spider-sense:
+  # Initial preference for newly created player profiles.
+  enabled-by-default: true
+
+dynamic-version: 2
+
+web-swing:
+  pump-acceleration: 0.075
+  pump-curve: 2.0
+  braking-acceleration: 0.10
+  max-steering-angle-per-tick: 4.0
+  reel-speed: 0.18
+  launch-forward-impulse: 0.22
+  launch-upward-impulse: 0.28
+  launch-max-speed: 2.30
+  launch-cooldown-ticks: 8
+  enabled: true
+  max-range: 48.0
+  min-rope-length: 4.0
+  max-rope-length: 48.0
+  max-speed: 2.10
+  cooldown-ticks: 4
+  constraint-tolerance: 0.05
+  physics-update-interval: 1
+  visual-update-interval: 2
+  particle-spacing: 0.5
+  max-particles-per-player: 48
+  global-visual-budget: 384
+
+web-bind:
+  enabled: true
+  max-range: 20.0
+  duration-ticks: 100
+  cooldown-ticks: 20
+  max-targets-per-player: 3
+  max-active-targets: 50
+  surface-pin:
+    enabled: true
+    max-distance: 2.5
+  targeting:
+    allow-players: false
+    allow-bosses: false
+    require-line-of-sight: true
+
+web-zip:
+  enabled: true
+  max-range: 48.0
+  min-range: 4.0
+  max-speed: 2.00
+  max-acceleration: 0.25
+  max-deceleration: 0.32
+  arrival-radius: 0.65
+  arrival-speed: 0.20
+  max-duration-ticks: 80
+  cooldown-ticks: 8
+  safe-clearance: 0.25
+  stuck-timeout-ticks: 8
+
+  point-launch:
+    activation-window-ticks: 6
+    input-buffer-ticks: 3
+    activation-distance: 4.0
+    forward-impulse: 0.50
+    upward-impulse: 0.60
+    momentum-retention: 0.85
+    max-speed: 2.40
+    cooldown-ticks: 12
+
+wall-crawl:
+  enabled: true
+  attach-range: 1.5
+  max-adhesion-speed: 0.12
+  surface-check-interval: 1
+  detach-grace-ticks: 3
+  surfaces:
+    walls: true
+    ceilings: true
+    floors: false
+  traversal:
+    corner-transitions: true
+    wall-to-ceiling: true
+    ceiling-to-wall: true
+    max-transition-angle: 100.0
+    transition-speed: 0.20
+    surface-clearance: 0.05
+  movement:
+    normal-speed: 0.30
+    sprint-speed: 0.50
+    sneak-speed: 0.10
+    acceleration: 0.06
+    deceleration: 0.08
+  wall-run:
+    max-speed: 0.80
+    acceleration: 0.10
+    deceleration: 0.12
+    momentum-retention: 0.80
+  ledge-climb:
+    enabled: true
+    upward-speed: 0.38
+    forward-speed: 0.42
+    max-duration-ticks: 16
+    minimum-headroom: 0.10
+  wall-jump:
+    momentum-retention: 0.75
+    directional-control: 0.35
+    enabled: true
+    horizontal-impulse: 0.65
+    vertical-impulse: 0.55
+    cooldown-ticks: 8
+    max-speed: 1.80
+  reattach:
+    cooldown-ticks: 8
+    require-surface-change-or-distance: true
+  visual:
+    max-particles-per-player: 8
+
+superhuman:
+  enabled: true
+  enabled-by-default: true
+  pvp:
+    enabled: false
+  strength:
+    enabled: true
+    damage-multiplier: 1.25
+    knockback-multiplier: 1.15
+  agility:
+    enabled: true
+    movement-speed-multiplier: 1.22
+    jump-velocity-multiplier: 1.40
+    fall-damage-reduction: 0.85
+    dive-acceleration: 0.07
+    dive-max-fall-speed: 2.20
+    air-control:
+      enabled: true
+      max-turn-degrees: 2.0
+      strength: 0.035

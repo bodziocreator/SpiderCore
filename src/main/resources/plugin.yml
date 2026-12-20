@@ -1,0 +1,24 @@
+name: SpiderCore
+version: '${version}'
+main: pl.majkel.spidercore.SpiderCorePlugin
+api-version: '1.21.6'
+description: SpiderCore for Paper 1.21.6.
+libraries:
+  - '${sqliteJdbc}'
+commands:
+  spider:
+    description: Web Shooter, profile and SpiderCore administration.
+    usage: /spider
+permissions:
+  spidercore.use:
+    description: Use SpiderCore movement abilities and view your profile.
+    default: true
+  spidercore.give:
+    description: Give a Web Shooter to an online player.
+    default: op
+  spidercore.admin:
+    description: Reload SpiderCore configuration.
+    default: op
+  spidercore.debug:
+    description: View SpiderCore movement diagnostics.
+    default: op

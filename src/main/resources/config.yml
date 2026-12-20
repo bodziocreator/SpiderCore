@@ -1,0 +1,6 @@
+# Changes to these settings take effect after a server restart.
+database:
+  busy-timeout-ms: 5000
+
+profiles:
+  autosave-interval-ticks: 1200
