@@ -57,7 +57,7 @@ W PowerShell w katalogu projektu wykonaj:
 
 Zadanie sprawdza metadane, JSON i lokalne ścieżki tekstur. Nie wymaga kompilowania pluginu. Zasoby `minecraft:` dostarcza gra.
 
-1. Skopiuj `build/distributions/SpiderCore-resource-pack-1.0.0-beta.1.zip` do `.minecraft/resourcepacks/`. Nie rozpakowuj ZIP-a.
+1. Skopiuj `build/distributions/SpiderCore-resource-pack-1.0.0.zip` do `.minecraft/resourcepacks/`. Nie rozpakowuj ZIP-a.
 2. W opcjach gry włącz paczkę i ustaw ją przed innymi paczkami modyfikującymi ten sam przedmiot. Po podmianie ZIP-a przeładuj zasoby klawiszami **F3 + T**.
 3. Sprawdź dotychczasowy Web Shooter lub poproś operatora o `/spider give NazwaGracza`. Obejrzyj obie ręce, widok F5, ekwipunek, przedmiot na ziemi i ramkę.
 4. Dla porównania weź zwykłą marchewkę na patyku. Powinna zachować wygląd Minecrafta.

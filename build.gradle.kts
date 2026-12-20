@@ -49,7 +49,10 @@ tasks.processResources {
     }
 }
 
+val distributionVersion = project.version.toString().substringBefore("-beta.")
+
 tasks.jar {
+    archiveVersion.set(distributionVersion)
     isPreserveFileTimestamps = false
     isReproducibleFileOrder = true
 }
@@ -120,7 +123,7 @@ val resourcePack by tasks.registering(Zip::class) {
             }
         }
     }
-    archiveFileName.set("SpiderCore-resource-pack-${project.version}.zip")
+    archiveFileName.set("SpiderCore-resource-pack-${distributionVersion}.zip")
     destinationDirectory.set(layout.buildDirectory.dir("distributions"))
     isPreserveFileTimestamps = false
     isReproducibleFileOrder = true

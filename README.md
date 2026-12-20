@@ -60,7 +60,7 @@ Hold the Web Shooter in your main hand for web actions.
 
 ## Installation
 
-1. Download `SpiderCore-1.0.0-beta.1.jar` from the [beta release](https://github.com/bodziocreator/SpiderCore/releases/tag/v1.0.0-beta.1).
+1. Download `SpiderCore-1.0.0.jar` from the [beta release](https://github.com/bodziocreator/SpiderCore/releases/tag/v1.0.0-beta.1).
 2. Stop the server, place the JAR in `plugins/` and start the server.
 3. Review `config.yml`, `abilities.yml` and `messages.yml` in `plugins/SpiderCore/`. Back up this directory before upgrading.
 4. Run `spider give PlayerName` in the server console with the player online and a free inventory slot.
@@ -68,7 +68,7 @@ Hold the Web Shooter in your main hand for web actions.
 
 ## Resource Pack
 
-Download `SpiderCore-resource-pack-1.0.0-beta.1.zip` from the same release.
+Download `SpiderCore-resource-pack-1.0.0.zip` from the same release.
 Place the unopened ZIP in the client's `resourcepacks/` folder and enable it under **Options → Resource Packs**.
 
 The glove uses the `spidercore:web_shooter` item model. Gameplay identifies the item through persistent data, so the abilities remain available without the pack. Ordinary carrots on sticks keep their vanilla appearance.
